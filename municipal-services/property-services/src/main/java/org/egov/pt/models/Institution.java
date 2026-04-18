@@ -1,6 +1,6 @@
 package org.egov.pt.models;
 
-import org.egov.tracer.annotations.CustomSafeHtml;
+import org.hibernate.validator.constraints.SafeHtml;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 
@@ -23,27 +23,27 @@ import lombok.ToString;
 @Builder
 public class Institution {
 
-	@CustomSafeHtml
+	@SafeHtml
 	@JsonProperty("id")
 	private String id;
 
-	@CustomSafeHtml
+	@SafeHtml
 	@JsonProperty("tenantId")
 	private String tenantId;
 
-	@CustomSafeHtml
+	@SafeHtml
 	@JsonProperty("name")	
 	private String name;
 
-	@CustomSafeHtml
+	@SafeHtml
 	@JsonProperty("type")
 	private String type;
 
-	@CustomSafeHtml
+	@SafeHtml
 	@JsonProperty("designation")
 	private String designation;
 
-	@CustomSafeHtml
+	@SafeHtml
 	@JsonProperty("nameOfAuthorizedPerson")
 	private String nameOfAuthorizedPerson;
 

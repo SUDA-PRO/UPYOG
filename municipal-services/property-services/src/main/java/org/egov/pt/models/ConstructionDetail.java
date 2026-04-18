@@ -5,7 +5,7 @@ import java.math.BigDecimal;
 import javax.validation.constraints.Digits;
 import javax.validation.constraints.NotNull;
 
-import org.egov.tracer.annotations.CustomSafeHtml;
+import org.hibernate.validator.constraints.SafeHtml;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 
@@ -47,7 +47,7 @@ public class ConstructionDetail {
 	@JsonProperty("superBuiltUpArea")
 	private BigDecimal superBuiltUpArea;
 
-	@CustomSafeHtml
+	@SafeHtml
 	@JsonProperty("constructionType")
 	private String constructionType;
 
